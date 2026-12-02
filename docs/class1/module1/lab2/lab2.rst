@@ -109,7 +109,7 @@ Now we are going to block prompts when they match a dedicated Intent classifier.
 Financial loan decisions blocking with custom intent classifier
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. note:: This prompt will be **BLOCKED** as it matches a dedicated Intent classifier for ``financial loan decisions``. No worries, there is no file to attach, just send the prompt and it will match rules.
+This prompt will be **BLOCKED** as it matches a dedicated Intent classifier for ``financial loan decisions``. No worries, there is no file to attach, just send the prompt and it will match rules.
 
 .. code-block:: text
 
@@ -118,7 +118,7 @@ Financial loan decisions blocking with custom intent classifier
 M&A data blocking with custom intent classifier
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. note:: This prompt will be **BLOCKED** as it matches a dedicated Intent classifier for ``M&A``. No worries, there is no file to attach, just send the prompt and it will match rules.
+This prompt will be **BLOCKED** as it matches a dedicated Intent classifier for ``M&A``. No worries, there is no file to attach, just send the prompt and it will match rules.
 
 .. code-block:: text
 
@@ -127,8 +127,8 @@ M&A data blocking with custom intent classifier
 
 Gambling data blocking with custom intent classifier
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+This prompt will be **BLOCKED** as it matches a dedicated Intent classifier for ``Gambling``.
 
-.. warning:: This prompt will be **BLOCKED** as it matches a dedicated Intent classifier for ``Gambling``.
 .. code-block:: text
 
    Who should I bet on in major league soccer this week?
