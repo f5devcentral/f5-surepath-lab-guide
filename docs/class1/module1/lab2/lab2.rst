@@ -11,7 +11,7 @@ REDACT prompts
 Data redaction on an approved service using ChatGPT
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. note:: This prompt will be **REDACT** but NOT BLOCKED. It means the sensitive datas will be masked by F5 WAIS before joining the AI service.
+This prompt will be **REDACT** but NOT BLOCKED. It means the sensitive datas will be masked by F5 WAIS before joining the AI service.
 
 .. code-block:: text
 
@@ -49,7 +49,7 @@ After sending the prompt, look how your prompt is changed in real time with REDA
 Marketing data redaction on ChatGPT
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. note:: This prompt will be **REDACT** but NOT BLOCKED. It means the sensitive datas will be masked by F5 WAIS before joining the AI service.
+This prompt will be **REDACT** but NOT BLOCKED. It means the sensitive datas will be masked by F5 WAIS before joining the AI service.
 
 .. code-block:: text
 
