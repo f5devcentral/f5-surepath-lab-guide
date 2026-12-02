@@ -20,7 +20,7 @@ It covers:
 
 * ``(Class 2)`` F5 Workforce AI security - Build your own lab 
 
-  * Not yet available. Coming soon !!!
+  * Available from a different lab environment and UDF environment.
 
 
 .. toctree::
