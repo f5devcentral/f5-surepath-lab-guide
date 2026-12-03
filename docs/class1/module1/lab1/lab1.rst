@@ -1,5 +1,5 @@
-Connect to the Client and discover the tools
-============================================
+Connect to the Client and discover the AI services
+==================================================
 
 The Windows 11 machine has several tools already installed and configured
 

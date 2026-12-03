@@ -3,7 +3,7 @@ MCP Intercept
 
 .. warning:: Currently, we have a limited number of Anthropic tokens, so please be careful and anticipate your demo/tests. The quota is resetted every 24hours. We recommand to use you own Claude trial account.
 
-.. note:: A MCP Server is running on the windows machine. It is the Azure MCP server. This MCP server allow Claude to query our F5 Sales Azure susbcription. 
+.. note:: A MCP Server is running on the windows machine. It is the Azure MCP server. This MCP server allow Claude to query our F5 Sales Azure subscription. 
 
 * Open Claude **Desktop** application and not the Web version. The application is available in the task bar.
 
