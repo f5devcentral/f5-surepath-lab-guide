@@ -45,6 +45,10 @@ Get back to your Default Policy and click on ``Classifiers``tab. You can see tha
 .. image:: ../../pictures/insights.png
    :scale: 50 %
 
+* You can also track all insights from a specific user. Click on the ``End Users`` tab, and search for your user. Click on the right arrow to see the details.
+
+.. image:: ../../pictures/insights-user.png
+
 ----
 
 .. note:: This is the end of the lab guide. Feel free to navigate and explore the F5 WAIS Admin Portal. You can also send your own prompts to try triggering BLOCK or REDACT.
