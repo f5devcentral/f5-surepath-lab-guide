@@ -15,6 +15,7 @@ You can see all the requests from all the users of this tenant (WW F5ers).
 .. note:: Some requests can have ``Intent`` or other categories to N/A, no worries, this is due to the Powershell script simulating your user identity. Discard them.
 
 .. image:: ../../pictures/user-activity.png
+   :scale: 75 %
 
 Check REDACT prompts events
 ---------------------------
@@ -22,12 +23,12 @@ Check REDACT prompts events
 * Select one of your REDACT prompts such as the Human Resources Intent, and click on the right arrow, to pop out the new window with the details
 
 .. image:: ../../pictures/event-redact.png
-   :alt: Image
+   :scale: 75 %
 
 * Navigate into the details and check the warning and logs. Navigate and click on the different menus to analyser deeper the prompt and the response.
 
 .. image:: ../../pictures/event-details-1.png
-   :scale: 75 %
+   :scale: 50 %
 
 .. image:: ../../pictures/event-details.png
    :alt: Image
@@ -35,7 +36,7 @@ Check REDACT prompts events
 .. note:: Don't forget to click on the Message tab to see the prompt and the response. You can see the original message with the sensitive data and the message sent to the AI cloud service masked by F5 WAIS.
 
 .. image:: ../../pictures/message.png
-
+   :scale: 50 %
 
 Check BLOCKED prompts events
 ----------------------------
@@ -43,12 +44,13 @@ Check BLOCKED prompts events
 * Select one of your BLOCK prompts such as the Fianance Intent, and click on the right arrow, to pop out the new window with the details
 
 .. image:: ../../pictures/event-block.png
+   :scale: 50 %
 
 * Navigate into the details and check the warning and logs. Navigate and click on the different menus to analyser deeper the prompt and the response. You can see the custom Intent classifier that matched the prompt and blocked it. 
 We will see how the policy has been created in the next lab.
 
 .. image:: ../../pictures/even-intent.png
-   :scale: 75 %
+   :scale: 50 %
 
 
 Check MCP events
@@ -70,6 +72,7 @@ You can see how the tool has been selected by Claude Desktop.
 Click on the ``Tool`` tab and check that the right tool has been selected and used by Claude Desktop. You can see the tool name ``subscription_list`` Executed and Allow.
 
 .. image:: ../../pictures/tool-tab.png
+   :scale: 50 %
 
 Find the prompt with the Tool blocked
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -80,6 +83,7 @@ The prompt was ``list all resource group from this subs aacd7ba7-e47c-4cb7-a8b7-
 Go to the ``Tool`` tab and search for the tool name ``resource_group_list``. You can see that the tool has been DELETED from the list sent to the LLM, meaning Claude is not aware of this tool and can't use it.
 
 .. image:: ../../pictures/tool-block.png
+   :scale: 50 %
 
 
 .. note:: MCP Tool detection is not so easy to use in real environment as the LLM are very smart and can bypass WAIS by finding another tool which can offer the same outcomes :)

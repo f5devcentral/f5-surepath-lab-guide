@@ -13,6 +13,7 @@ Now, it is time to understand the policy applied to your prompts. You will see h
 If you scroll down, you can see the ``Catch-all Service Action`` set to ``Block``. It means that if a service is not explicitly allowed, it will be blocked by default.
 
 .. image:: ../../pictures/catch-all-action.png
+   :scale: 50 %
 
 * In the MCP Tools tab, check the Blocked tools. You can recognize the Tool we blocked in the previous lab, the ``resource_group_list`` tool. It is blocked because it is not allowed in the policy.
 
@@ -44,6 +45,10 @@ Get back to your Default Policy and click on ``Classifiers``tab. You can see tha
 
 .. image:: ../../pictures/insights.png
    :scale: 50 %
+
+* You can also track all insights from a specific user. Click on the ``End Users`` tab, and search for your user. Click on the right arrow to see the details.
+
+.. image:: ../../pictures/insights-user.png
 
 ----
 
