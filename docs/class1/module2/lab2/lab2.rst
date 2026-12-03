@@ -1,22 +1,22 @@
 Check and learn the policy applied
 ==================================
 
+Now, it is time to understand the policy applied to your prompts. You will see how the policy is configured and what are the settings applied to your prompts.
+
 * In Chrome, click on F5 Workforce AI security Admin Portal - No Login required, SSO done
 * On the left menu, click on ``Default Policy``. 
+* You can start by the ``Services`` tab, and check the services that are enabled and allowed. As you can see a service can be allowed but in Monitoring mode, meaning no action is taken, only monitoring and logging.
 
 .. image:: ../../pictures/default-policy.png
    :scale: 50 %
 
-* You can start by the ``Services`` tab, and check the services that are enabled and allowed. As you can see a service can be allowed but in Monitoring mode, meaning no action is taken, only monitoring and logging.
+If you scroll down, you can see the ``Catch-all Service Action`` set to ``Block``. It means that if a service is not explicitly allowed, it will be blocked by default.
 
-.. image:: ../../pictures/services.png
-   :scale: 50 %
+.. image:: ../../pictures/catch-all-action.png
 
-* In the MCP Tools tab, check the tools allowed. You can see we only allow ``Github`` with ``List`` tools. And also check the default ``actions``
+* In the MCP Tools tab, check the Blocked tools. You can recognize the Tool we blocked in the previous lab, the ``resource_group_list`` tool. It is blocked because it is not allowed in the policy.
 
-  .. note:: As you can see, ``read-only tools`` are allowed even if they are not explicitily allowed in the policy. And all other tools are blocked.
-
-.. image:: ../../pictures/mcp-settings.png
+.. image:: ../../pictures/mcp-tools.png
    :scale: 50 %
 
 * In the ``Sensitive Data`` tab, you can see the sensitive entities enabled.
@@ -24,17 +24,21 @@ Check and learn the policy applied
 .. image:: ../../pictures/pii.png
    :scale: 50 %
 
-* The ``Classifiers`` are set in 2 separated sections. The intent is set on the left menu and the classifiers are enabled into the policy. As you can see, 4 classifiers are enabled in blocking mode.
+* The ``Classifiers`` are created into the left menu ``Classifiers``. Click on it
 
 .. image:: ../../pictures/classifiers-menu.png
-   :scale: 50 %
 
-* Click on the left menu ``Classifiers`` to see the list of classifiers and select one by clicking on the right arrow.
+Select one by clicking on the right arrow.
 
-  * You can see that 100 messages has been added to learn the Classifier on what to detect.
+  * You can see that 500 messages has been added to learn the Classifier on what to detect.
 
 .. image:: ../../pictures/classifiers-messages.png
    :scale: 50 %
+
+Get back to your Default Policy and click on ``Classifiers``tab. You can see that all classifiers are enabled and set to ``Block``. That's why your prompts have been blocked when they match M&A intents, Financial intents or Gambling intents.
+
+.. image:: ../../pictures/policy-classifiers.png
+
 
 * Then, last things to see today, are the ``insights``. Click on the left menu ``Insights`` to see the list of insights.
 
@@ -43,4 +47,4 @@ Check and learn the policy applied
 
 ----
 
-.. note:: This is the end of the lab guide. Feel free to navigate and explore the Surepath Admin Portal. You can also send your own prompts to try triggering BLOCK or REDACT.
+.. note:: This is the end of the lab guide. Feel free to navigate and explore the F5 WAIS Admin Portal. You can also send your own prompts to try triggering BLOCK or REDACT.
