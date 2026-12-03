@@ -13,6 +13,7 @@ MCP Intercept
 * Wait to see the Azure MCP Connector
 
   .. image:: ../../pictures/azure-toggle.png
+     :scale: 50%
 
 Use a MCP tool allowed
 ----------------------
@@ -29,6 +30,7 @@ You will get a response from Claude with the list of subscription from the F5 Sa
 You can click on the details from the response in Claude to see how Claude found the tools list, and selected the tool names ``subscription_list``. This tool is allowed in our WAIS policy.
 
   .. image:: ../../pictures/claude-mcp-tool-used.png
+     :scale: 50%
 
 Use a MCP tool disallowed
 -------------------------
@@ -44,4 +46,4 @@ Send this prompt
 You can see that Claude is not able to answer to your prompt because it does not have any clue this tool exists. WAIS deleted this tool from the list of tools available to Claude before asking the LLM what to do.
 
   .. image:: ../../pictures/claude-mcp-tool-blocked.png
-
+     :scale: 50%
