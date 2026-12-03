@@ -16,9 +16,12 @@ You can see all the requests from all the users of this tenant (WW F5ers).
 
 .. image:: ../../pictures/user-activity.png
 
-* Select one prompt, and click on the right arrow, to pop out the new window with the details
+Check REDACT prompts events
+---------------------------
 
-.. image:: ../../pictures/right-arrow.png
+* Select one of your REDACT prompts such as the Human Resources Intent, and click on the right arrow, to pop out the new window with the details
+
+.. image:: ../../pictures/event-redact.png
    :alt: Image
 
 * Navigate into the details and check the warning and logs. Navigate and click on the different menus to analyser deeper the prompt and the response.
@@ -29,19 +32,54 @@ You can see all the requests from all the users of this tenant (WW F5ers).
 .. image:: ../../pictures/event-details.png
    :alt: Image
 
-.. note:: Don't forget to click on the Message tab to see the prompt and the response. If the prompt has been REDACT, you can see the original, what's more you can see also the ``Classifier`` ...
+.. note:: Don't forget to click on the Message tab to see the prompt and the response. You can see the original message with the sensitive data and the message sent to the AI cloud service masked by F5 WAIS.
 
 .. image:: ../../pictures/message.png
 
-* For the MCP Demo, when you send the prompt with Claude Desktop with the Github MCP server, find the request in the list and click on the details.
 
-You can see a new tab ``Tools``. These are the MCP tools that are running on the MCP server. 
+Check BLOCKED prompts events
+----------------------------
 
-.. image:: ../../pictures/mcp-tool-output.png
-   :alt: image
+* Select one of your BLOCK prompts such as the Fianance Intent, and click on the right arrow, to pop out the new window with the details
 
-Click on the message to see the tools used with the prompt.
+.. image:: ../../pictures/event-block.png
 
-.. image:: ../../pictures/details-mcp2.png
-   :alt: image
+* Navigate into the details and check the warning and logs. Navigate and click on the different menus to analyser deeper the prompt and the response. You can see the custom Intent classifier that matched the prompt and blocked it. 
+We will see how the policy has been created in the next lab.
+
+.. image:: ../../pictures/even-intent.png
    :scale: 75 %
+
+
+Check MCP events
+----------------
+
+* Find your prompt with the MCP tool used, you can identify it with the Intent ``Information Technology`` and also the ``Tool`` Violations which can be hidden in the ``+2 more`` tag.
+And click on the right arrow, to pop out the new window with the details.
+
+.. image:: ../../pictures/event-mcp.png
+
+Find the prompt with the Tool allowed
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Check the message first, and find the prompt ``list all subscription from my azure tenant``. This one is allowed. 
+You can see how the tool has been selected by Claude Desktop.
+
+.. image:: ../../pictures/event-mcp.png
+
+Click on the ``Tool`` tab and check that the right tool has been selected and used by Claude Desktop. You can see the tool name ``subscription_list`` Executed and Allow.
+
+.. image:: ../../pictures/tool-tab.png
+
+Find the prompt with the Tool blocked
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Now, find the prompt with the Tool blocked, you can identify it with the Intent ``Information Technology`` and also the ``Tool`` Violations which can be hidden in the ``+2 more`` tag.
+The prompt was ``list all resource group from this subs aacd7ba7-e47c-4cb7-a8b7-90f81fdd3865``
+
+Go to the ``Tool`` tab and search for the tool name ``resource_group_list``. You can see that the tool has been DELETED from the list sent to the LLM, meaning Claude is not aware of this tool and can't use it.
+
+.. image:: ../../pictures/tool-block.png
+
+
+.. note:: MCP Tool detection is not so easy to use in real environment as the LLM are very smart and can bypass WAIS by finding another tool which can offer the same outcomes :)
